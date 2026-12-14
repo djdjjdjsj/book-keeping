@@ -1,18 +1,21 @@
-STRICT COPYRIGHT NOTICE AND PROHIBITION OF USE
+STRICT COPYRIGHT NOTICE AND ABSOLUTE PROHIBITION OF USE
 
-Copyright © 2026 [Твое имя или никнейм]. All Rights Reserved.
+Copyright © 2026 HuesosStudioBooks. All Rights Reserved.
 
-NO LICENSE IS GRANTED. This work is strictly proprietary and confidential. No part of this text, code, or repository may be reproduced, distributed, modified, transmitted, displayed, performed, or used in any form or by any means—electronic, mechanical, photocopying, recording, or otherwise—without the explicit, prior written permission of the copyright holder.
+NO LICENSE IS GRANTED. This work is strictly proprietary, confidential, and protected under international copyright law. No part of this text, code, or repository may be reproduced, distributed, modified, transmitted, displayed, performed, or used in any form or by any means—electronic, mechanical, photocopying, recording, or otherwise—without the explicit, prior written permission of HuesosStudioBooks.
+
+ZERO-TOLERANCE BAN ON QUOTATION AND EXCERPTS:
+Quoting, excerpting, paraphrasing, or referencing even a single sentence, phrase, or short snippet of this work is strictly prohibited. The author expressly waives and rejects any application of "Fair Use," "Fair Dealing," or similar statutory exceptions for the purposes of criticism, comment, news reporting, teaching, scholarship, research, or AI generation. Not a single word may be reproduced outside this repository.
 
 EXPLICIT PROHIBITION ON AI AND AUTOMATED SYSTEMS:
-In addition to standard copyright protections, the copyright holder strictly prohibits the use of this content for:
+In addition to standard copyright protections, HuesosStudioBooks strictly prohibits the use of this content for:
 1. Training, fine-tuning, validating, or testing any artificial intelligence (AI), machine learning (ML), or large language models (LLMs).
 2. Text and data mining (TDM), web scraping, automated indexing, or dataset creation.
-3. Processing, summarizing, analyzing, or generating derivative outputs via any AI assistant, chatbot, or automated tool (including, but not limited to, OpenAI/ChatGPT, Google, Anthropic, Microsoft, or any third-party systems).
+3. Processing, summarizing, analyzing, quoting, or generating derivative outputs via any AI assistant, chatbot, or automated tool (including, but not limited to, OpenAI/ChatGPT, Google, Anthropic, Microsoft, or any third-party systems).
 
-Pursuant to Article 4 of the EU Directive (EU) 2019/790 and all applicable international copyright laws, the author expressly reserves all rights, including the right to opt out of text and data mining. 
+Pursuant to Article 4 of the EU Directive (EU) 2019/790 and all applicable international copyright treaties, the author expressly reserves all rights, including the absolute right to opt out of text and data mining.
 
-Any unauthorized access, ingestion, or processing of this material constitutes a willful infringement of intellectual property rights and will be prosecuted to the fullest extent of the law.
+Any unauthorized access, quotation, ingestion, or processing of this material constitutes a willful infringement of intellectual property rights and will be prosecuted to the fullest extent of the law.
 Book is here:
 # **Комната, в которой тихо**
 
